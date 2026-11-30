@@ -1,52 +1,50 @@
 ---
 description: >-
-  Open Collective’s investors help us build a company that works for our
-  community, while maintaining the independence we need to evolve.
+  Open Collective started as a venture-backed company. Since 2024, the platform
+  has been stewarded by a community-governed nonprofit, the Open Finance
+  Consortium.
 hidden: true
 ---
 
 # Our Investors
 
-Open Collective is building something for people who want to work for real change.
+The Open Collective Platform no longer has investors. Since 2024, it has been stewarded by the [Open Finance Consortium (OFiCo)](https://oficonsortium.org/), a nonprofit governed by the fiscal hosts and communities that use it. This page explains how the platform was funded before that, and how the transition happened.
 
-To do that, we needed investors who were willing to support us - but allow us to retain our independence.
+### Early investment (2015-2024)
 
-Since our launch in 2015, we have raised a total of $2,815,000 so far, including:
+The platform was originally built by Open Collective Inc., a company that raised a total of $2,815,000:
 
 * $815k in convertible notes in 2015-2016
-* A $2M Series Seed in June 2017.
+* A $2M Series Seed in June 2017
 
-Our investors believe in our mission - so they allow us to focus on real impact over rapid growth, and do not control the platform.
+The company looked for investors who cared about social impact more than rapid growth, and it kept majority ownership and control of its decisions. Open Collective Inc. published its [investor updates](https://blog.opencollective.com/tag/investor-updates) on its blog. These are kept as a historical record.
 
-{% embed url="https://www.youtube.com/watch?t=128s&v=bbtQcW4E_RU" %}
+### Exit to community
+
+In 2022, Open Collective Inc. committed to an [exit to community](https://opencollective.com/e2c). Instead of being acquired or listed on the stock market, the platform would belong to the people who rely on it.
+
+In October 2024, this became reality. Fiscal hosts representing thousands of collectives created the Open Finance Consortium and reached an agreement with Open Collective Inc. to take over the platform. Read the announcement: [The Open Collective Platform is moving to a community-governed non-profit](https://blog.opencollective.com/the-open-collective-platform-is-moving-to-a-community-governed-non-profit/).
+
+As part of the agreement:
+
+* The platform, its team, and the collectives it serves moved to the nonprofit.
+* Co-founder Pia Mancini donated all of their Open Collective Inc. stock and options to the nonprofit, and the executive team gave up their stock options.
+* Platform fees and platform tips now fund the nonprofit instead of the company.
+* Open Collective Inc. kept its brand and most of its cash reserves, and gave the nonprofit initial funding to keep the platform running without disruption.
+
+### Who owns and runs the platform today
+
+* **Open Finance Consortium Inc. (OFiCo)** is a U.S. 501(c)(6) nonprofit association. It governs the platform. Its members, mostly fiscal hosts, take part in general assemblies and vote on governance decisions.
+* **OFi Technologies (OFiTech)** is a subsidiary of OFiCo. It operates and maintains the platform.
+
+Neither organization has outside investors. OFiCo is funded by membership fees. OFiTech is funded by [platform tips](../giving-to-collectives/platform-tips.md) and by the [plans](https://opencollective.com/pricing) that hosts and organizations pay for.
 
 {% hint style="info" %}
-[Discover who’s invested in Open Collective since 2015 here](our-investors.md).
+Fiscal hosts can join the nonprofit and help govern the platform. See [Certified Member](../fiscal-hosts/certified-member.md).
 {% endhint %}
 
-### Investor Updates
+### Support the platform
 
-We update our investors annually, in public, [on our blog.](https://blog.opencollective.com/tag/investor-updates) Our latest update [can be found here.](https://blog.opencollective.com/open-collective-2022-investors-update)&#x20;
+You can contribute directly to [OFi Consortium](https://opencollective.com/ofico), the nonprofit that stewards the platform, or to [OFi Technologies](https://opencollective.com/ofitech), which maintains it.
 
-### Our Strategy for 2023-24
-
-Over the next two years, we aim to prepare Open Collective so that it can become a platform that can scale while maintaining its values.
-
-This will include:
-
-* Building a mature team that’s ready for the future, with clear processes and stronger communications
-* Growing based on what makes us different, and discovering what our community wants next
-* Co-designing the next phase of our platform with our users and communities&#x20;
-* Allow our community to scale by giving hosts the help they need to grow
-
-To find out more about what that means for Open Collective, read our [2023-24 strategy post](https://blog.opencollective.com/oc-strategy-2023-2024).
-
-### Exiting to Community
-
-Often, startups develop to the point where they are acquired by a larger organization, or are listed on the stock market. This is known as an “exit”.
-
-Instead of planning for this, we are actively exploring an “exit to community” - in which our users and community become owners of the platform.
-
-This means that Open Collective would continue to grow, in the interests of those that use and value it.
-
-To learn more about this, visit our Exit to Community page \[link to https://opencollective.com/e2c]
+To learn more about the history of Open Collective, see [About Open Collective](about-open-collective.md).
