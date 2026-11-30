@@ -194,9 +194,7 @@
 
 * [About Open Collective](our-organization/about-open-collective.md)
 * [Our Organization](our-organization/our-organization.md)
-* [About](our-organization/about.md)
 * [Mission And Values](our-organization/mission-and-values.md)
 * [Our Team](our-organization/our-team.md)
-* [Our Investors](our-organization/our-investors.md)
 * [Our Community Guidelines](our-organization/our-community-guidelines.md)
 * [Press and Media](our-organization/press-and-media.md)
