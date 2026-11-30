@@ -31,7 +31,7 @@ This is why we always try to focus on solutions that promote sharing and support
 
 ### Inclusivity
 
-We are a proudly inclusive company.
+We are a proudly inclusive organization.
 
 This means that our community draws from many different backgrounds and experiences. And we stand in solidarity with people of every ability, age, body size, caste, class, color, education, ethnicity, gender identity and expression, immigration status, language, level of experience, mental and physical health, national origin, nationality, neurotype, occupation, personal appearance, race, religion, socio-economic status, sex, and sexual identity and orientation.
 
@@ -87,6 +87,6 @@ We want to be a platform that helps spark the growth of transformative collectiv
 
 This means that we need to be a place that these groups can rely on. We need to be sustainable, and ensure that we can be there for our community for years to come.
 
-We are not driven by the need for a profitable “exit” or reckless growth. We encourage our community to build strong individual and collective foundations, so we can all be resilient and create lasting change.
+We are not driven by profit or reckless growth. We encourage our community to build strong individual and collective foundations, so we can all be resilient and create lasting change.
 
 We want Open Collective to live beyond us. This is why we build, share and document in such a way that others can continue our work, and lead us into the future.

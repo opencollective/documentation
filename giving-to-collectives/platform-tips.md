@@ -24,7 +24,7 @@ By adding a platform tip, you’re helping us keep the platform running smoothly
 
 When you add a platform tip, you are paying the platform operator (OFiTech) in addition to your chosen collective. Your fiscal host collects the tip on the platform’s behalf and remits it separately from collective funds.
 
-The Open Collective platform remains sustainable due to our investors and the platform fees from hosts. [You can find out more about our pricing here](../why-open-collective/pricing.md).
+The Open Collective platform is run on a nonprofit basis and is sustained by platform tips and the plans that hosts and organizations pay for. [You can find out more about our pricing here](../why-open-collective/pricing.md).
 
 However, your optional platform tips also play a huge role in helping us to maintain and improve the platform.
 

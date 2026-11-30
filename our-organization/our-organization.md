@@ -11,13 +11,13 @@ We believe that people have the power to make the world better, if they work tog
 
 Since launching in 2015, we’ve created an ecosystem that reaches across the world. We provide a place for all sorts of organizations to raise funds, manage expenses, and make an impact.
 
-Open Collective is about community, solidarity, and hope - and we’ve built our company with that in mind, every step of the way.
+Open Collective is about community, solidarity, and hope - and we’ve built our organization with that in mind, every step of the way.
 
 [Learn more about how Open Collective works](../why-open-collective/how-open-collective-works.md)
 
 ### Find Out More
 
-Our company is committed to openness and transparency. In this section, you can find out more about Open Collective itself: how we started, our values, and the investors that have helped us grow.
+We are committed to openness and transparency. In this section, you can find out more about Open Collective itself: how we started, our values, and the nonprofit that stewards the platform today.
 
 You can also check our Press and Media section for logos, media assets, and more information about our mission.
 
@@ -25,13 +25,13 @@ To find out more about how the platform works and whether it’s right for you, 
 
 
 
-#### [About Open Collective](about.md)
+#### [About Open Collective](about-open-collective.md)
 
-Learn more about how Open Collective started, and what it set out to achieve.
+Learn more about how Open Collective started, and how it became community-governed.
 
 #### [Mission and Values](mission-and-values.md)
 
-Discover what we believe in, and how it’s shaped our company.
+Discover what we believe in, and how it shapes our work.
 
 #### [Our Team](our-team.md)
 
