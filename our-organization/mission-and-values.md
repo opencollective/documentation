@@ -55,7 +55,7 @@ We do this because being transparent enables us to build trust within the commun
 
 The Open Collective platform has been built with transparency in mind. Our collectives and hosts manage money in the open, rather than in a private account.
 
-But it goes further than that: Our team strives to be reachable and welcoming. Our platform’s code is open source, so people can see what we change and why. Our budget is public. We are upfront about our future plans, and share our investor updates regularly on our blog.
+But it goes further than that: Our team strives to be reachable and welcoming. Our platform’s code is open source, so people can see what we change and why. Our budget is public. We are upfront about our future plans, and share updates regularly on our blog.
 
 ### Privacy
 
