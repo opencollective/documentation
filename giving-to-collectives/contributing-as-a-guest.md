@@ -23,6 +23,8 @@ Select how often you want to give (one-time, monthly or yearly, when available),
 
 On the next page ("Contribute as a guest"), enter your email address. You must provide a contact email for the receipt. Adding a name is optional, unless the contribution requires your legal name or address: this is the case for event tickets, for tiers that require an address, and for contributions above a threshold set by the Fiscal Host.
 
+When your legal name is required, enter your actual legal name (at least 5 characters); a display name is not accepted in its place. When your address is required, you must enter an address, not only a country. These requirements are also checked when the contribution is submitted, so a contribution missing this information is rejected.
+
 Fill in your preferred payment method, and complete your contribution. You will shortly receive an email confirming your donation.
 
 #### Claiming a Guest Account&#x20;

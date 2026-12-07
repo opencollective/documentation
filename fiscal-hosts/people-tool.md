@@ -77,7 +77,20 @@ Clicking a person opens their account detail at **Dashboard > People > {account}
 
 ### Header
 
-The header shows account type, KYC status, tax form status, and counts of rejected or spam expenses. Actions include **View Profile** and **Copy URL**.
+The header shows account type, KYC status, tax form status, and counts of rejected or spam expenses. Actions include **View Profile**, **Copy URL** and, for individuals and organizations, **Request information**.
+
+### Requesting missing information
+
+Fiscal host admins can use **Request information** to email an individual or organization and ask them to add or correct their **legal name** and/or **address**. This is only possible for accounts that have at least one transaction with your fiscal host.
+
+The request modal:
+
+* shows the account's current legal name and address, and preselects what is missing or invalid (for example, a legal name shorter than 5 characters, or a location with only a country and no address);
+* lets you pick which parts of the address need to be corrected;
+* lets you add an optional message (up to 1,000 characters), included in the email;
+* warns you when an earlier request from your fiscal host has not been fulfilled yet.
+
+The email goes to the individual, or to each admin of the organization, with a link to their profile settings. You can send one request per account every 24 hours. Requests appear in the activity log as **Contributor information requested**.
 
 ### Overview tab
 
