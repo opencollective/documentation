@@ -84,6 +84,14 @@ Verification is **not currently mandatory** — payees can still submit expenses
 If you have concerns about an unverified PayPal payout method on a specific expense, you can use the "Mark as Incomplete" action to ask the payee to update their payout method before you process payment.
 {% endhint %}
 
+## Scheduled PayPal payouts
+
+When an expense is scheduled for payment with PayPal, it is paid automatically by a job that runs every hour. Scheduling the payout is what authorizes the payment, so:
+
+* The other admins of the Fiscal Host receive an email when a PayPal payout is scheduled, so they can unschedule it before it is paid if needed. The admin who scheduled it does not receive this email. Admins can unsubscribe from this notification.
+* Right before paying, Open Collective checks that the admin who scheduled the payout is still an admin of the Fiscal Host, and that the Collective's balance can still cover it (scheduled expenses are paid oldest first).
+* If a check fails, the expense goes back to **Approved** and the reason is shown in the expense's activity. No email is sent in that case.
+
 ## PayPal payout batch ID
 
 After a PayPal payout is initiated, the expense timeline shows an **Expense processing** entry with a **PayPal payout batch ID**. Use this ID to locate the payment in your PayPal Payouts dashboard for reconciliation and support requests.
