@@ -49,6 +49,10 @@ If you are not a US-based person, you will only be subject to income tax in your
 
 When you submit a tax form, your US person or entity status is saved on your account. If that status is already on file, it cannot be changed in the form. Contact your Fiscal Host if your situation has changed and you need to resubmit a tax form.
 
+### **Foreign tax identifying number (FTIN)**
+
+The W-8BEN and W-8BEN-E forms ask for your foreign tax identifying number (FTIN), the tax number issued by your country of residence. If your country does not legally require you to have one, check **Check if FTIN not legally required** below the FTIN field instead (line 6b on the W-8BEN, line 9c on the W-8BEN-E). This clears the FTIN field, and the box is checked on the generated form. Otherwise, the FTIN is required to submit the form.
+
 {% hint style="warning" %}
 If you are filling out a W-8BEN or W-8BEN-E form, you may be asked if you claim "tax treaty benefits for chapter 3 purposes". This is to determine if you are a resident of a foreign country that has an agreement with the US which makes it exempt from US income taxes (or taxed at a reduced rate).
 
