@@ -16,17 +16,29 @@ For example, if in January your Fiscal Host owes $5 and in February your collect
 
 A special type of expense is created when you owe Open Collective money from Platform Tips or Host Fees.&#x20;
 
-**Platform Tips** are an optional fee that contributors can add on top of contributions to support the Open Collective platform. If a tip is made with a bank transfer transaction, the money, including the tip, will arrive in your bank account.&#x20;
+**Platform Tips** are an optional fee that contributors can add on top of contributions to support the Open Collective platform. If a tip is made with a bank transfer transaction, the money, including the tip, will arrive in your bank account. The same happens for Stripe payments when the tip can't be collected through Stripe (see [Stripe contributions where the tip is not collected automatically](#stripe-contributions-where-the-tip-is-not-collected-automatically)).&#x20;
 
 {% hint style="info" %}
-When a payment with a tip goes through Stripe, the tip is automatically diverted to Open Collective, and you don't need to do anything.
+When a payment with a tip goes through Stripe, the tip is usually diverted to Open Collective automatically at payment time, and you don't need to do anything. This is not the case for Fiscal Hosts whose Stripe account is based in Brazil (BRL), or for Fiscal Hosts that have opted out of direct collection: their Stripe tips are collected through the Platform Settlement instead.
 {% endhint %}
 
 **Host Fee Share** (shown as "Platform Share" on the expense) is the 15% a Fiscal Host on legacy pricing pays to Open Collective when they charge their hosted Collectives a [Host Fee](setting-up-a-fiscal-host/setting-your-fiscal-host-fees.md). Fiscal Hosts on a [platform subscription](../organizations/platform-subscription.md) don't pay a Host Fee Share.&#x20;
 
-Every month, the total amount of money owed from platform tips sent to the Fiscal Host through manual bank transfers and host fee share is calculated and submitted to the Fiscal Host as an expense. We refer to this total figure as the **Platform Settlement**. Platform Tips and Host Fee Share are billed in separate settlement expenses, so you may receive more than one in the same month.
+Every month, the total amount of money owed from platform tips sent to the Fiscal Host (through manual bank transfers, or through Stripe when the tip could not be collected automatically) and host fee share is calculated and submitted to the Fiscal Host as an expense. We refer to this total figure as the **Platform Settlement**. Platform Tips and Host Fee Share are billed in separate settlement expenses, so you may receive more than one in the same month.
 
 Platform Settlement Expenses will automatically appear once per month if any tips or host fee shares are due to be transferred to Open Collective. You can proceed to approve and pay it like any other expense including via card using Stripe.
+
+### Stripe contributions where the tip is not collected automatically
+
+Normally, when a contribution goes through your connected Stripe account, the platform tip is taken at payment time as a Stripe [application fee](https://docs.stripe.com/connect/direct-charges#collect-fees), and only the contribution itself reaches your Stripe balance.
+
+Stripe does not allow this for Brazilian accounts: "In line with Brazilian regulatory and compliance requirements, platforms based outside of Brazil with Brazilian connected accounts can't collect application fees through Stripe." See [Stripe's documentation on direct charges](https://docs.stripe.com/connect/direct-charges).
+
+So if your Stripe account is based in Brazil (BRL), the full payment, tip included, lands in your Stripe balance. The tip is recorded as owed to Open Collective and collected through the regular Platform Settlement expense, exactly like tips on manual or bank transfer contributions. The same applies to any Fiscal Host that has opted out of direct collection.
+
+#### Verifying the amounts
+
+Each Platform Settlement expense has a CSV file attached that lists the tips it covers. When you are logged in as an admin of the Fiscal Host, the CSV also includes the Stripe charge ID of each contribution, so you can look up every charge in your Stripe dashboard and check that the tip amounts match what you received.
 
 ### Which payout method is used
 

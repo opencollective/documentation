@@ -20,6 +20,12 @@ How to connect to Stripe:
 Make sure your Stripe account is correctly configured to make live charges. Without this contributors will not be able to make payments.&#x20;
 {% endhint %}
 
+## Platform Tips on Stripe contributions
+
+When a contributor adds a [Platform Tip](../../giving-to-collectives/platform-tips.md), the tip is usually taken at payment time as a Stripe application fee, so only the contribution reaches your Stripe balance.
+
+Stripe doesn't allow platforms based outside of Brazil to collect application fees from Brazilian connected accounts. If your Stripe account is based in Brazil (BRL), or if your Fiscal Host has opted out of direct collection, the full payment, tip included, lands in your Stripe balance. The tip is then collected through the monthly [Platform Settlement](../platform-settlements.md#stripe-contributions-where-the-tip-is-not-collected-automatically) expense.
+
 ## Currencies Enabled by Stripe
 
 Donation amounts will be denominated in the currency of the Fiscal Host’s Stripe Account, which can be set up in the following currencies:&#x20;
