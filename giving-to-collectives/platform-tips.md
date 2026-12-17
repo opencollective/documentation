@@ -22,7 +22,7 @@ By adding a platform tip, you’re helping us keep the platform running smoothly
 
 #### Where is my platform tip going?
 
-When you add a platform tip, you are paying the platform operator (OFiTech) in addition to your chosen collective. Your fiscal host collects the tip on the platform’s behalf and remits it separately from collective funds.
+When you add a platform tip, you are paying the platform operator (OFiTech) in addition to your chosen collective. Depending on how you pay and on the fiscal host, the tip is either sent directly to the platform when you pay (as with most card payments through Stripe), or collected by your fiscal host on the platform’s behalf and remitted separately from collective funds through a [Platform Settlement](../fiscal-hosts/platform-settlements.md).
 
 The Open Collective platform is run on a nonprofit basis and is sustained by platform tips and the plans that hosts and organizations pay for. [You can find out more about our pricing here](../why-open-collective/pricing.md).
 
