@@ -43,6 +43,10 @@ When you click on the shield icon for the expense, it will display only the chec
 Red indicators are warnings, not blocks. Fiscal Host admins can still proceed with processing payments even if a red security check is applied to an expense.
 {% endhint %}
 
+### Blocked accounts
+
+If the payee or the submitter of an expense is [blocked by your Fiscal Host](../managing-your-collectives/blocking-an-account.md), a red check shows who is blocked and the reason you gave. It is a warning only: you can still pay what the account is owed. This check is shown on any Fiscal Host, to Fiscal Host admins only.
+
 ### Legal document checks
 
 If the Fiscal Host processing an expense requires US tax forms, the payee's most recent received tax form (W-9, W-8BEN or W-8BEN-E) is compared with the payee's account details. These checks appear under the **Legal Document** scope and flag:

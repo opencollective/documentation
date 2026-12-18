@@ -140,6 +140,7 @@
   * [Vendors](fiscal-hosts/managing-your-collectives/vendors.md)
   * [Viewing your Host Reports](fiscal-hosts/managing-your-collectives/viewing-your-host-reports.md)
   * [Freezing a Collective](fiscal-hosts/managing-your-collectives/freezing-a-collective.md)
+  * [Blocking an Account](fiscal-hosts/managing-your-collectives/blocking-an-account.md)
   * [Unhosting a Collective](fiscal-hosts/managing-your-collectives/unhosting-a-collective.md)
 * [Receiving Money](fiscal-hosts/receiving-money/README.md)
   * [Bank Transfers](fiscal-hosts/receiving-money/bank-transfers.md)
