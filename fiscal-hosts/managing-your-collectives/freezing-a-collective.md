@@ -49,3 +49,5 @@ You can opt to send the Collective admins a message explaining the reasons for t
 1. Find the Collective you previously froze in your list of hosted Collectives (use the Frozen tab)
 2. Click the three dots at the end of its row
 3. Select "Unfreeze collective", then confirm with "Unfreeze"
+
+To stop a specific person or organization instead of a whole Collective, see [Blocking an Account](blocking-an-account.md).

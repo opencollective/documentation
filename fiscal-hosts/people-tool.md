@@ -28,6 +28,7 @@ Preset filters at the top of the list:
 * **Financial Contributors**
 * **Expense Submitters**
 * **Payees**
+* **Blocked** - accounts blocked by your fiscal host. See [Blocking an Account](managing-your-collectives/blocking-an-account.md)
 
 ### Filters and sorting
 
@@ -64,6 +65,7 @@ Click the row actions menu to:
 * **View All Contributions** - opens Incoming Contributions filtered to this person
 * **View All Transactions** - opens host transactions filtered to this person
 * **Submit Manual KYC Verification** - available for individuals when KYC is enabled
+* **Block / Unblock** - stop an individual or organization from contributing or submitting expenses to your fiscal host. See [Blocking an Account](managing-your-collectives/blocking-an-account.md)
 
 Click a row to open the account detail page.
 
@@ -132,4 +134,5 @@ When KYC is enabled, shows verification history and a button to submit a new man
 
 * [Know Your Customer (KYC)](know-your-customer-kyc.md)
 * [Dashboard Navigation](dashboard-navigation.md)
+* [Blocking an Account](managing-your-collectives/blocking-an-account.md)
 * [Vendors](managing-your-collectives/vendors.md) - separate vendor directory for organizations. The **Platform Organizations** tab of the Vendors dashboard supports the same **Missing information** filter and year option on the amount filters.
