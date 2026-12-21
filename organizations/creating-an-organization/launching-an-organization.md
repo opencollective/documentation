@@ -25,6 +25,9 @@ If you are not sure you are able to manage your project's finances or admin effe
 ### Creating an Independent Organization
 
 1. Go to [https://opencollective.com/signup/organization](https://opencollective.com/signup/organization)
-2. Create your Organization by filling in the form
+2. Create your Organization by filling in the form. You need to enter a **legal address** for the Organization (the address fields depend on the Country of Incorporation you select). It is used on the receipts and invoices your Organization issues.
 3. Follow the steps in your dashboard to setup all the details
 
+{% hint style="info" %}
+If your Organization is on a paid platform plan and has no address set (a country alone is not enough), its admins receive an email asking them to add one in the Organization's dashboard info settings. The reminder is sent at most once every 30 days until an address is added.
+{% endhint %}
