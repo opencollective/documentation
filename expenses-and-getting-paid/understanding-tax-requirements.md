@@ -21,7 +21,9 @@ This page will provide some basic details on what you may be asked to do. Howeve
 
 ### **Submitting expenses to a Collective with a US-Based Fiscal Host**
 
-If you submit expenses totalling $2000 or more in a year to a US-based Fiscal Host, it may be required to collect certain information. This applies even if you are based outside the US. The threshold applies to the total of your qualifying expenses to that host in the year, including expenses that are pending or approved but not paid yet.
+If you submit expenses totalling $2,000 or more in a year to a US-based Fiscal Host ($2,100 or more for 2027 onward), it may be required to collect certain information. This applies even if you are based outside the US. The threshold applies to the total of your qualifying expenses to that host in the year, including expenses that are pending or approved but not paid yet.
+
+The default threshold follows the IRS 1099 reporting threshold for the year of the expense: $600 up to 2025, $2,000 for 2026, and $2,100 from 2027. Expenses from 2026 still use the $2,000 threshold, even if the tax form is collected in 2027.
 
 The threshold applies to invoices and grants, not to reimbursements. Fiscal Hosts may use different thresholds for US and non-US people or entities, including a threshold of zero that requires a tax form regardless of the amount.
 
