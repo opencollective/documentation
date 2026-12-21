@@ -24,7 +24,7 @@ If a Collective is frozen, it cannot:
 * Create new Events or Projects
 * Add or remove new team members<br>
 
-By default, freezing a Collective also pauses its active recurring contributions. They are resumed when you unfreeze the Collective. You can turn off the "Pause recurring contributions" option when freezing if you want them to continue.
+By default, freezing a Collective also pauses its active recurring contributions. When you unfreeze the Collective, only the contributions that were paused by your freeze are resumed. Contributions paused for another reason (for example by the contributor) stay paused. You can turn off the "Pause recurring contributions" option when freezing if you want them to continue.
 {% endhint %}
 
 Only Collectives and Funds can be frozen. Their Events and Projects are frozen with them: to freeze an Event or Project, freeze its parent Collective.
@@ -49,5 +49,9 @@ You can opt to send the Collective admins a message explaining the reasons for t
 1. Find the Collective you previously froze in your list of hosted Collectives (use the Frozen tab)
 2. Click the three dots at the end of its row
 3. Select "Unfreeze collective", then confirm with "Unfreeze"
+
+When paused recurring contributions are resumed, contributors are not charged for every period that was missed during the freeze. A contribution that was due recently (less than 25 days ago for monthly, 340 days for yearly) is charged once; otherwise the next charge moves to the start of the next period.
+
+If a frozen Collective leaves your Fiscal Host, the freeze is lifted but its paused recurring contributions are not resumed. Contributors can resume them themselves under the new host.
 
 To stop a specific person or organization instead of a whole Collective, see [Blocking an Account](blocking-an-account.md).
